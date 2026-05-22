@@ -1,0 +1,43 @@
+{
+  "_comment": "Tokens to exclude from BSC trending pool BEFORE analysis. Hot-updateable without touching skill code.",
+  "stablecoins": [
+    "USDT",
+    "USDC",
+    "BUSD",
+    "DAI",
+    "TUSD",
+    "USDD",
+    "FRAX",
+    "FDUSD",
+    "USDV"
+  ],
+  "wrapped_majors": [
+    "WBNB",
+    "BNB",
+    "WETH",
+    "ETH",
+    "BTCB",
+    "WBTC",
+    "BTC"
+  ],
+  "blue_chips_excluded_from_meme_scout": [
+    "CAKE",
+    "BAKE",
+    "XVS",
+    "ALPACA",
+    "AUTO",
+    "BAND",
+    "LINK",
+    "DOT",
+    "ADA",
+    "XRP",
+    "TRX",
+    "MATIC"
+  ],
+  "manual_block": [],
+  "_notes": {
+    "matching": "Case-insensitive on ticker. Duplicate tickers across mint addresses are handled separately by keeping highest-volume instance.",
+    "blue_chips": "Blue chips are excluded by default because this is a MEME scout. If a user wants to scan all BNB tokens including blue chips, they can ask the scout to 'include blue chips' to override.",
+    "manual_block": "Use to block known scams or rugged tokens by ticker or contract address."
+  }
+}
